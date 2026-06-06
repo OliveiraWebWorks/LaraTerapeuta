@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150">
+<defs><style>.a{fill:#4d5f53}.b{fill:#8a6b50}.c{font-family:Georgia,serif;font-size:42px;font-weight:700}.d{font-family:Arial,sans-serif;font-size:15px;letter-spacing:5px}</style></defs>
+<circle cx="64" cy="72" r="42" fill="#f3eadb" stroke="#4d5f53" stroke-width="4"/>
+<circle cx="64" cy="72" r="8" class="a"/><circle cx="40" cy="48" r="7" class="b"/><circle cx="88" cy="49" r="7" class="b"/><circle cx="39" cy="96" r="7" class="b"/><circle cx="91" cy="95" r="7" class="b"/>
+<path d="M64 72 L40 48 M64 72 L88 49 M64 72 L39 96 M64 72 L91 95" stroke="#4d5f53" stroke-width="3" stroke-linecap="round"/>
+<text x="126" y="68" class="a c">Lara Monteiro</text><text x="129" y="100" class="b d">TERAPIA SISTÊMICA</text>
+</svg>
